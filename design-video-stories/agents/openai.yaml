@@ -1,0 +1,5 @@
+interface:
+  display_name: "design video stories"
+  short_description: "用五步叙事法创作、改写和审查短视频脚本，检查开场、因果与结尾"
+policy:
+  allow_implicit_invocation: true
